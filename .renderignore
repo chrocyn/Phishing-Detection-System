@@ -1,0 +1,8 @@
+# Keep the deployment artifacts small and avoid irrelevant files
+.git/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+logs/
+reports/
